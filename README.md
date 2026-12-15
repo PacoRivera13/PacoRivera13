@@ -1,7 +1,7 @@
-<h1 align="center">Hi, I'm Paco 👋</h1>
+<h1 align="center">Hi, I'm Fran 👋</h1>
 
 <p align="center">
-  <b>Francisco Gonzalez Rivera</b><br>
+  <b>Francisco Javier Gonzalez Rivera</b><br>
   Tech Lead · Senior Full Stack Developer (.NET + Angular) · AI-Assisted Engineering
 </p>
 
