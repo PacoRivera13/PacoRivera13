@@ -83,7 +83,14 @@ Gerardo built the Telegram channel, the AI engine on Amazon Bedrock and the web 
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/playwright/playwright-original.svg" width="44" height="44" alt="Playwright" title="Playwright">
 </p>
 
-**AI-assisted engineering:** GitHub Copilot · Claude Code · custom agents, skills, instructions and knowledge bases
+## AI tools I work with
+
+| | Tool | How I use it |
+|:---:|---|---|
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ai/github-copilot-dark.svg"><img src="assets/ai/github-copilot.svg" width="36" alt="GitHub Copilot"></picture> | **GitHub Copilot** | Coding with custom agents, instructions and team knowledge bases |
+| <img src="assets/ai/claude-code.svg" width="36" alt="Claude Code"> | **Claude Code** | Agentic development with custom skills, from feature analysis to bug fixing |
+| <img src="assets/ai/bolt.svg" width="36" alt="Bolt"> | **Bolt** | Building web apps from prompts |
+| <img src="assets/ai/microsoft-copilot.svg" width="36" alt="Microsoft Copilot"> | **Microsoft Copilot** | Daily work assistant |
 
 ## Azure, DevOps and live monitoring
 
