@@ -72,9 +72,10 @@ Gerardo built the Telegram channel, the AI engine on Amazon Bedrock and the web 
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/css3/css3-original.svg" width="44" height="44" alt="CSS3" title="CSS3">
 </p>
 
-**DevOps and testing**
+**Cloud, DevOps and testing**
 
 <p>
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/azure/azure-original.svg" width="44" height="44" alt="Microsoft Azure" title="Microsoft Azure">&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/azuredevops/azuredevops-original.svg" width="44" height="44" alt="Azure DevOps" title="Azure DevOps">&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/githubactions/githubactions-original.svg" width="44" height="44" alt="GitHub Actions" title="GitHub Actions">&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/docker/docker-original.svg" width="44" height="44" alt="Docker" title="Docker">&nbsp;
@@ -83,6 +84,14 @@ Gerardo built the Telegram channel, the AI engine on Amazon Bedrock and the web 
 </p>
 
 **AI-assisted engineering:** GitHub Copilot · Claude Code · custom agents, skills, instructions and knowledge bases
+
+## Azure, DevOps and live monitoring
+
+| | Area | What I've worked with |
+|:---:|---|---|
+| <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/azuredevops/azuredevops-original.svg" width="36" alt="Azure DevOps"> | **Azure DevOps** | CI/CD pipelines, deployments and Artifacts |
+| <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/azure/azure-original.svg" width="36" alt="Microsoft Azure"> | **Azure** | Resources, App Service instances and Key Vault |
+| 🚨 | **Live monitoring** | Tracking production incidents with Stackify, Sentry and TrackJS, and writing root cause analysis reports |
 
 ## AWS: what I've been building with
 
