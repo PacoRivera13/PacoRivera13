@@ -89,9 +89,9 @@ Gerardo built the Telegram channel, the AI engine on Amazon Bedrock and the web 
 
 | | Area | What I've worked with |
 |:---:|---|---|
-| <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/azuredevops/azuredevops-original.svg" width="36" alt="Azure DevOps"> | **Azure DevOps** | CI/CD pipelines, deployments and Artifacts |
+| <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/azuredevops/azuredevops-original.svg" width="36" alt="Azure DevOps"> | **Azure DevOps** | Built the CI/CD pipeline templates, with stages and approval gates for deployments; also worked with Artifacts |
 | <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/azure/azure-original.svg" width="36" alt="Microsoft Azure"> | **Azure** | Resources, App Service instances and Key Vault |
-| 🚨 | **Live monitoring** | Tracking production incidents with Stackify, Sentry and TrackJS, and writing root cause analysis reports |
+| 🚨 | **Live monitoring** | Investigated live data issues with Stackify, Sentry and TrackJS, created alerts to monitor app usage and spot improvements, and wrote root cause analysis reports |
 
 ## AWS: what I've been building with
 
