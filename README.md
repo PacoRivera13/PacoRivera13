@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Francisco Javier Gonzalez Rivera</b><br>
-  Tech Lead · Senior Full Stack Developer (.NET + Angular) · AI-Assisted Engineering
+  Tech Lead · Senior Full Stack Developer (.NET + Angular) · Azure & AWS · AI-Assisted Engineering
 </p>
 
 <p align="center">
